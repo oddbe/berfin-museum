@@ -58,7 +58,7 @@ const MUSEUM = {
   ],
 
   final: {
-    letter: "Sevgili Berfin,\n\nHayatıma girdiğin dönemden bugüne kadar birlikte çok şey yaşadık, birçok şeyi atlattık. Önümüzde de daha uzun bir yol olduğunu düşünüyorum.\n\nHayatıma kattıklarını tek tek sayarak başını şişirmek yerine böyle bir şey yapayım dedim.\n\nArkadaşlığınla hayatımdaki büyük bir boşluğu doldurduğun ve yedek arkadaşım olduğun için teşekkür ederim. Umarım karşılığını verebiliyorumdur.\n\nSeni çok seviyorum, iyi ki doğdun. Her şey gönlünce olsun ömrüm.\n\n- Beyza",
+    letter: "Sevgili Berivan,\n\nHayatıma girdiğin dönemden bugüne kadar birlikte çok şey yaşadık, birçok şeyi atlattık. Önümüzde de daha uzun bir yol olduğunu düşünüyorum.\n\nHayatıma kattıklarını tek tek sayarak başını şişirmek yerine böyle bir şey yapayım dedim.\n\nArkadaşlığınla hayatımdaki büyük bir boşluğu doldurduğun ve yedek arkadaşım olduğun için teşekkür ederim. Umarım karşılığını verebiliyorumdur.\n\nSeni çok seviyorum, iyi ki doğdun. Her şey gönlünce olsun ömrüm.\n\n- Beyza",
     future: [
       "Daha çok piknik yapmak",
       "Birlikte bir konsere gitmek",
