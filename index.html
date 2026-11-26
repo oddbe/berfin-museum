@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Berfin Museum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- GİRİŞ -->
+<section id="intro" class="screen">
+  <div class="doors"><div class="door l"></div><div class="door r"></div></div>
+  <div class="ticket">
+    <p class="small">Giriş bileti · Tek kişilik</p>
+    <h1 id="museumTitle">THE BERFIN MUSEUM</h1>
+    <p class="est"><em>Est. the day we became friends</em></p>
+    <p class="warn">Biricik ziyaretçimize hoş geldiniz. Bu müzede sergilenen eserlerin tamamı gerçek olaylardan esinlenilmiştir. Bazıları utanç verici olabilir.</p>
+    <button id="enter" class="btn">Müzeye gir</button>
+  </div>
+</section>
+
+<!-- HARİTA -->
+<main id="map" class="screen hidden">
+  <header class="top">
+    <h2>Müze haritası</h2>
+    <p id="progress"></p>
+  </header>
+  <div class="plan" id="plan"></div>
+  <p class="entrance">Giriş</p>
+</main>
+
+<!-- ODA -->
+<section id="room" class="screen hidden">
+  <header class="top">
+    <button class="back" id="back">Haritaya dön</button>
+    <h2 id="roomTitle"></h2>
+    <p id="roomSub"></p>
+  </header>
+  <div id="roomBody"></div>
+</section>
+
+<div id="modal" class="modal hidden"></div>
+<canvas id="confetti"></canvas>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
